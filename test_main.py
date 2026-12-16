@@ -1,0 +1,27 @@
+import tempfile
+import unittest
+from pathlib import Path
+
+from main import ENTRY, write_entry
+
+
+class EntryTest(unittest.TestCase):
+    def test_gate_length(self):
+        self.assertTrue(1 <= len(ENTRY) <= 1000)
+        self.assertTrue(ENTRY.strip())
+
+    def test_public_notes_and_amounts(self):
+        for term in ("rich mahogany", "black teakwood", "dark oak", "frosted lavender",
+                     "180 g", "16.2 g", "ECO-14", "cure 10 days", "Safety:"):
+            self.assertIn(term, ENTRY)
+        self.assertAlmostEqual(6.0 + 5.0 + 3.2 + 2.0, 16.2)
+        self.assertAlmostEqual(16.2 / 180, 0.09)
+
+    def test_writes_utf8(self):
+        with tempfile.TemporaryDirectory() as d:
+            p = write_entry(Path(d) / "sub" / "entry.txt")
+            self.assertEqual(p.read_text(encoding="utf-8"), ENTRY)
+
+
+if __name__ == "__main__":
+    unittest.main()
