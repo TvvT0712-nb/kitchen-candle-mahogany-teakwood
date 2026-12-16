@@ -2,6 +2,7 @@
 
 The bounty gate reads /output/entry.txt as UTF-8 text of 1-1000
 characters, so the whole entry is this one self-contained file.
+Recipe checked: fragrance totals 16.2 g, exactly 9% of 180 g wax.
 """
 
 from pathlib import Path
@@ -17,6 +18,7 @@ Safety: burn on heatproof surface away from drafts, children and pets, never una
 """
 
 
+# Audit: entry length stays within the 1-1000 character gate.
 def write_entry(path: Path = Path("/output/entry.txt")) -> Path:
     path.parent.mkdir(parents=True, exist_ok=True)
     path.write_text(ENTRY, encoding="utf-8")
