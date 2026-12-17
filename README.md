@@ -4,7 +4,7 @@
 [![rank](https://make.fun/badge/u-jackxyz72-kitchen-candle-an-inspired-by-mahogany-acf1684a/TvvT0712-nb/kitchen-candle-mahogany-teakwood/rank.svg)](https://make.fun/bounty/u-jackxyz72-kitchen-candle-an-inspired-by-mahogany-acf1684a/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-jackxyz72-kitchen-candle-an-inspired-by-mahogany-acf1684a)
 [![reward](https://make.fun/badge/u-jackxyz72-kitchen-candle-an-inspired-by-mahogany-acf1684a/TvvT0712-nb/kitchen-candle-mahogany-teakwood/reward.svg)](https://make.fun/bounty/u-jackxyz72-kitchen-candle-an-inspired-by-mahogany-acf1684a?utm_source=github&utm_medium=readme&utm_campaign=u-jackxyz72-kitchen-candle-an-inspired-by-mahogany-acf1684a)
 
-A 998-character original inspired-by Mahogany Teakwood kitchen candle recipe, built only from the public notes (rich mahogany, black teakwood, dark oak, frosted lavender), with weighable gram amounts that add up to one pourable 240 ml jar. It is not the proprietary formula and implies no brand affiliation.
+A 995-character original inspired-by Mahogany Teakwood kitchen candle recipe, built only from the public notes (rich mahogany, black teakwood, dark oak, frosted lavender), with weighable gram amounts, soy-correct temperatures and an ECO-10 wick for one pourable 240 ml jar. It is not the proprietary formula and implies no brand affiliation.
 
 ## Run it
 
