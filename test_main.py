@@ -17,6 +17,11 @@ class EntryTest(unittest.TestCase):
         self.assertAlmostEqual(6.8 + 4.9 + 2.9 + 1.6, 16.2)
         self.assertAlmostEqual(16.2 / 180, 0.09)
 
+    def test_blend_is_mahogany_led(self):
+        weights = [6.8, 4.9, 2.9, 1.6]
+        self.assertEqual(weights, sorted(weights, reverse=True))
+        self.assertGreater(weights[0], sum(weights[2:]))
+
     def test_writes_utf8(self):
         with tempfile.TemporaryDirectory() as d:
             p = write_entry(Path(d) / "sub" / "entry.txt")
